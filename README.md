@@ -1,4 +1,4 @@
-# chatboard
+# Chatboard
 ## project objective
 The main objective of this project is to develop a simple rule-based chatbot using Python that can interact with users through text-based conversations. The chatbot responds to basic user inputs such as greetings, common questions, and farewell messages using predefined conditions. It aims to provide quick responses, demonstrate basic conversational automation, and understand fundamental Python concepts such as functions, loops, conditional statements, and user input handling.
 ## process
